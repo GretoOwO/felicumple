@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6d8c4" />
+  <meta name="description" content="Una carta de cumpleaños hecha con mucho cariño para Fosfo." />
+  <title>Para mi Fosforito linda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="ambient ambient-three" aria-hidden="true"></div>
+
+  <section id="openingScreen" class="opening-screen" aria-labelledby="openingTitle">
+    <div class="opening-glow opening-glow-a" aria-hidden="true"></div>
+    <div class="opening-glow opening-glow-b" aria-hidden="true"></div>
+
+    <div class="gift-stage" aria-hidden="true">
+      <div class="gift-shadow"></div>
+      <div class="gift-wrap">
+        <div class="gift-lid">
+          <span class="bow bow-left"></span>
+          <span class="bow bow-right"></span>
+          <span class="bow-knot"></span>
+        </div>
+        <div class="gift-box">
+          <span class="gift-ribbon ribbon-vertical"></span>
+          <span class="gift-ribbon ribbon-horizontal"></span>
+          <span class="gift-shine shine-one"></span>
+          <span class="gift-shine shine-two"></span>
+        </div>
+      </div>
+
+      <div class="envelope-wrap">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-letter-mini">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="seal-heart">♥</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="opening-card">
+      <p class="eyebrow">Un pequeño regalo hecho con cariño</p>
+      <h1 id="openingTitle">Para mi Fosforito linda</h1>
+      <p class="opening-message">Tengo algo pequeño para ti…<br>pero está hecho con mucho cariño.</p>
+      <button id="openButton" class="open-button" type="button" aria-label="Abrir mi carta">
+        <span class="button-glow"></span>
+        <span class="button-text">Abrir mi carta</span>
+      </button>
+      <p class="opening-note">Toca el botón y lee con calma.</p>
+    </div>
+  </section>
+
+  <main id="mainContent" class="main-content" aria-hidden="true">
+    <header class="letter-hero">
+      <div class="hero-shell">
+        <p class="hero-kicker">Feliz cumpleaños</p>
+        <h2>Fosfo/Sofia</h2>
+        <div class="hero-actions" aria-label="Accesos de la carta">
+          <button id="memoryButton" class="memory-link-button" type="button">
+            <span class="memory-link-icon">✦</span>
+            <span>Recuerdos</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="controls" aria-label="Controles de la carta">
+      <button id="musicToggle" class="control-button" type="button" aria-pressed="true">
+        <span class="control-icon">♪</span>
+        <span class="control-label">Pausar música</span>
+      </button>
+      <div class="volume-control" aria-label="Control de volumen de la música">
+        <span class="volume-icon" aria-hidden="true">♫</span>
+        <label class="volume-label" for="volumeSlider">Volumen</label>
+        <input id="volumeSlider" class="volume-slider" type="range" min="0" max="100" value="20" step="1" aria-label="Subir o bajar volumen de la música" />
+        <span id="volumeValue" class="volume-value" aria-live="polite">20%</span>
+      </div>
+      <button id="memoriesTop" class="control-button" type="button">
+        <span class="control-icon">✦</span>
+        <span class="control-label">Recuerdos</span>
+      </button>
+      <button id="backTop" class="control-button" type="button">
+        <span class="control-icon">↑</span>
+        <span class="control-label">Volver arriba</span>
+      </button>
+    </div>
+
+    <section class="letter-section" aria-labelledby="letterTitle">
+      <div class="paper-wrap">
+        <div class="paper-decoration top-left" aria-hidden="true"></div>
+        <div class="paper-decoration bottom-right" aria-hidden="true"></div>
+        <article class="letter-paper">
+          <div class="paper-header">
+            <p class="paper-label">Carta principal</p>
+            <h3 id="letterTitle">Para mi Fosfo</h3>
+            <p class="paper-date">Hecha para tu cumpleaños, con mucho cariño.</p>
+          </div>
+
+          <div class="letter-content">
+          <p class="letter-greeting">Fosfo, mi Fosforito linda, hermosa, preciosa, mi dulzura:</p>
+          <p>Hoy quería escribirte algo especial por tu cumpleaños. No algo simple, no algo hecho rápido, no algo que suene vacío, sino algo que salga de verdad de mí. Tal vez no me sé expresar de la mejor manera, tal vez a veces me cuesta ordenar todo lo que siento, pero aun así quería intentarlo, porque siento que tú mereces unas palabras bonitas, sinceras y hechas con mucho cariño.</p>
+          <p>Primero que nada, feliz cumpleaños. De todo corazón, espero que este día sea muy bonito para ti. Espero que puedas sonreír mucho, que puedas sentirte querida, valorada, especial, acompañada y feliz. Espero que, aunque tengas muchas cosas encima o estés ocupada, este día te regale aunque sea un ratito de paz, de alegría y de cosas bonitas. Porque tú mereces eso y mucho más.</p>
+          <p>No sé si alguna vez te lo he dicho bien, pero para mí eres una persona demasiado especial. De verdad. En el poco tiempo que llevamos conociéndonos, te volviste alguien que aprecio muchísimo. Y es curioso, porque a veces uno piensa que para que alguien sea importante tiene que pasar mucho tiempo, años, demasiadas historias o mil momentos, pero contigo entendí que no siempre funciona así. A veces una persona llega en unos meses y aun así logra sentirse cercana, bonita, importante, diferente.</p>
+          <p>Tú para mí eres esa persona.</p>
+          <p>Desde mi perspectiva, eres una chica demasiado tierna, hermosa, simpática y buena. Hay algo en tu forma de ser que me transmite mucha paz. Me gusta mucho cómo piensas, cómo ves las cosas, cómo tienes una dirección, una forma de mirar hacia adelante, una manera de ser que de verdad admiro. Tal vez no sé explicarlo perfecto, pero hay algo en ti que me gusta muchísimo. No solo por lo linda que eres, sino por lo que transmites, por tu forma de estar, por tu manera de hablar, por esa energía tan tuya que hace que conversar contigo se sienta bonito.</p>
+          <p>Y quizá esto suene muy cursi, pero hay personas que se sienten como compañía bonita. Personas con las que hablar no se siente pesado, ni forzado, ni incómodo. Personas con las que uno puede reírse, aprender, compartir, contar cosas, jugar, hablar de cualquier tema y aun así sentir que el tiempo pasa de una forma distinta. Tú eres así para mí.</p>
+          <p>Me gusta mucho cuando platicamos. Me gusta cuando jugamos. Me gusta cuando estamos en llamada y salen conversaciones de cualquier cosa. Me gusta esa sensación de estar aprendiendo uno del otro, de ir conociéndonos poco a poco, de descubrir detalles, pensamientos, formas de ser. Me gusta que contigo, incluso algo simple pueda sentirse especial.</p>
+          <p>Y eso es algo que valoro demasiado.</p>
+          <p>Todavía recuerdo el primer día que hablamos, o al menos uno de esos primeros momentos que se me quedaron grabados. Cuando jugamos WaterFrost y fue demasiado gracioso, porque salió eso de “sería una paja que murieras primero” y literalmente pasó. No sé, quizá para otra persona sería una tontería, un momento random más, pero para mí se volvió uno de esos recuerdos que se quedan ahí, guardados con cariño.</p>
+          <p>También recuerdo cuando en Discord te compartí todo el evento. Y que tú estuvieras ahí,  viendo, significó bastante para mí.</p>
+          <p>Y tú, de una u otra manera, has sido compañía para mí.</p>
+          <p>No sabes cuánto me ha ayudado tu compañía en momentos donde quizá yo no estaba tan bien. No quiero entrar en temas privados ni hacer esto triste de una forma pesada, pero sí quiero ser honesto: hubo momentos donde me sentía algo tristillo, donde cargaba cosas en silencio, donde quizá no decía todo lo que me pasaba, y aun así hablar contigo, jugar contigo o simplemente compartir un rato me ayudaba más de lo que tal vez imaginabas.</p>
+          <p class="letter-list">A veces una llamada puede cambiar el día.<br>
+A veces una conversación puede aliviar un poquito el corazón.<br>
+A veces una persona puede hacerte sentir menos solo sin siquiera darse cuenta.</p>
+          <p>Y tú hiciste eso por mí varias veces.</p>
+          <p>Por eso quiero darte las gracias. Gracias por estar cuando se pudo. Gracias por regalarme parte de tu tiempo, aunque sé que estás ocupada, aunque sé que tienes tus cosas, tu vida, tus responsabilidades, tus días cansados y tus momentos donde quizá no puedes estar tanto. Yo entiendo eso. De verdad lo entiendo. No quiero que sientas presión por eso, ni quiero que sientas que debes estar siempre. Solo quería que supieras que cada vez que estuviste, para mí significó mucho.</p>
+          <p>Y sí, también quiero ser sincero: te extraño muchas veces. Extraño hablar contigo como antes, extraño esas llamadas, extraño esa compañía que se sentía tan bonita. A veces se siente raro cuando algo que antes estaba más presente ahora se vuelve más poquito. Lo voy llevando, claro que sí, y entiendo que las cosas cambian, que la vida se mueve, que no siempre se puede estar igual. Pero aun así, no puedo negar que te extraño.</p>
+          <p class="letter-list">Extraño conversar contigo.<br>
+Extraño escucharte.<br>
+Extraño reírme contigo.<br>
+Extraño esos ratitos donde todo se sentía más tranquilo.<br>
+Extraño la sensación de estar compartiendo algo bonito contigo.</p>
+          <p>Pero no lo digo para hacerte sentir mal. Al contrario. Lo digo porque quiero que sepas que tu compañía sí tuvo valor para mí. Que no fuiste alguien más. Que no fuiste una persona cualquiera que llegó y ya. Que para mí, aunque llevemos poco tiempo conociéndonos, ocupas un lugar muy bonito y muy especial.</p>
+          <p>No quiero perderte, Fosfo. De verdad no quiero. No porque quiera obligar nada, ni porque quiera que todo sea perfecto, sino porque le tengo mucho cariño a lo que eres, a lo que hemos compartido y a lo que poco a poco hemos iremos construyendo. No quiero hacerte sentir triste, ni incómoda, ni presionada. Lo último que quisiera es causarte algo malo. Yo solo quiero cuidarte desde el cariño, respetarte, valorarte y recordarte lo mucho que significas para mí.</p>
+          <p>Porque sí, eres muy importante.</p>
+          <p>A veces me pongo a pensar en cómo cambian las cosas con el tiempo. En cómo llegan personas que uno no esperaba, en cómo poco a poco empiezan a tener importancia, en cómo se vuelven parte de tus días, de tus pensamientos, de tus recuerdos. Y también pienso en que el futuro es incierto. Nadie sabe qué pasará mañana, ni cómo serán las cosas después, ni si todo seguirá igual, ni si la vida nos llevará por caminos diferentes.</p>
+          <p>Pero justamente por eso quería escribirte esto ahora.</p>
+          <p>Porque no quiero esperar a que pasen años para decirte que te tengo cariño. No quiero guardarme palabras bonitas solo por miedo a sonar intenso o cursi. No quiero que algún día mires atrás y nunca hayas sabido lo especial que fuiste para mí en esta etapa. Quiero que lo sepas hoy, en tu cumpleaños, en un día que debería recordarte lo valiosa que eres.</p>
+          <p>Quiero que sepas que te quiero mucho. Muchísimo, la verdad. Tal vez más de lo que logro decir normalmente. Quizá cuando hablamos no siempre encuentro las palabras exactas, quizá me trabo o no sé cómo decir todo sin que suene raro, pero en el fondo hay algo muy sincero: te tengo un cariño enorme. Un cariño bonito, de esos que nacen de la admiración, de la ternura, de la compañía y de los momentos que se guardan en silencio.</p>
+          <p>Fosforito, tú tienes algo muy lindo. Y no hablo solo de lo exterior, aunque para mí eres hermosa. Hablo de esa forma tuya de existir, de cómo puedes hacer que una conversación se sienta especial, de cómo puedes alegrar un rato sin hacer demasiado, de cómo puedes quedarte en la mente de alguien simplemente siendo tú.</p>
+          <p>A veces pienso que hay recuerdos que no parecen grandes cuando los estás viviendo, pero después se vuelven enormes. Como esas llamadas que quizá empezaban normal y terminaban siendo algo que yo disfrutaba demasiado. Como esos momentos jugando donde hablábamos, nos reíamos o simplemente compartíamos el rato. Como esas veces donde no pasaba nada espectacular, pero yo me sentía bien porque estabas ahí.</p>
+          <p>Y creo que eso es lo más bonito.</p>
+          <p>Porque lo más especial no siempre son los momentos perfectos. A veces lo más especial es lo cotidiano. Es hablar de cualquier cosa. Es reírse por algo tonto. Es estar en llamada sin necesidad de que todo sea profundo. Es jugar y que el tiempo se pase rápido. Es sentir que con alguien puedes ser un poquito más tú.</p>
+          <p>Contigo sentí eso.</p>
+          <p>Y por eso hoy, en tu cumpleaños, quería regalarte algo que no fuera solo un “feliz cumpleaños” normal. Quería regalarte palabras. Quería dejarte un pedacito de lo que siento, algo que puedas leer y recordar que hay alguien que te aprecia demasiado, que te mira con mucho cariño, que agradece haberte conocido y que desea de corazón que te vaya bonito.</p>
+          <p class="letter-list">Deseo que la vida te trate con ternura.<br>
+Deseo que encuentres personas que te cuiden bien.<br>
+Deseo que nunca olvides lo valiosa que eres.<br>
+Deseo que cumplas tus metas, tus sueños, tus planes.<br>
+Deseo que sigas creciendo, aprendiendo y encontrando tu camino.<br>
+Deseo que sonrías mucho, incluso en los días difíciles.<br>
+Deseo que este nuevo año de vida te traiga cosas buenas, personas bonitas y momentos que algún día recuerdes con nostalgia.</p>
+          <p>Y también deseo poder seguir formando parte de tu vida, aunque sea poquito, aunque sea de la forma que se pueda, aunque sea a nuestro ritmo. No necesito que todo sea perfecto. Solo me gustaría que lo bonito que tenemos no se pierda. Que sigamos conociéndonos. Que sigamos compartiendo. Que sigamos teniendo momentos que después podamos recordar con una sonrisa.</p>
+          <p>Porque de verdad me encanta tu compañía.</p>
+          <p>Me encanta cuando hablamos y siento que puedo aprender algo de ti. Me encanta cuando salen conversaciones inesperadas. Me encanta cuando te noto feliz o emocionada por algo. Me encanta tu forma tierna de ser. Me encanta poder llamarte Fosforito, linda, hermosa, preciosa, dulzura, porque de alguna manera esos nombres se sienten como una forma pequeña de decirte todo el cariño que te tengo.</p>
+          <p>Y ojalá nunca dudes de eso.</p>
+          <p>Ojalá nunca dudes de que eres alguien especial. Ojalá nunca pienses que tu presencia no importa. Porque a veces uno no dimensiona el impacto que tiene en la vida de otra persona. A veces uno cree que solo está hablando, solo está jugando, solo está acompañando un rato. Pero para la otra persona, ese rato puede haber sido justo lo que necesitaba. Esa llamada pudo haberle arreglado el día. Esa risa pudo haberle bajado un peso del pecho. Esa compañía pudo haber significado muchísimo.</p>
+          <p>Y tú significaste eso para mí.</p>
+          <p>No sé si algún día leas esto de nuevo en el futuro. Tal vez pase tiempo, tal vez cambien cosas, tal vez nuestra vida sea diferente. Pero si algún día vuelves a leer estas palabras, quiero que recuerdes que hubo un momento en el que alguien te escribió con muchísimo cariño. Que hubo alguien que te vio como una persona hermosa no solo por fuera, sino por todo lo que eras. Que hubo alguien que agradeció cada llamada, cada conversación, cada juego, cada risa, cada instante compartido contigo.</p>
+          <p class="letter-list">Quiero que recuerdes que fuiste importante.<br>
+Que fuiste compañía.<br>
+Que fuiste calma.<br>
+Que fuiste alegría.<br>
+Que fuiste un recuerdo bonito incluso mientras todavía estabas presente.</p>
+          <p>Y si algún día la vida cambia, si algún día las cosas no son como ahora, aun así quiero que sepas que siempre voy a guardar con cariño esta etapa. Porque hay personas que llegan y dejan algo. Tú dejaste cosas lindas en mí. Dejaste recuerdos, sonrisas, nostalgia, ganas de seguir conociéndote, y una sensación muy bonita que no sé explicar del todo.</p>
+          <p>Tal vez por eso este texto se me hace tan largo. Porque cuando alguien importa, uno no sabe resumir. Cuando alguien se vuelve especial, un “gracias” se queda corto. Cuando alguien te acompaña en momentos donde lo necesitabas, no alcanza con decir “me caes bien”. Y cuando alguien como tú aparece, uno quiere encontrar la forma de decir: “oye, gracias por existir, gracias por estar, gracias por ser tú”.</p>
+          <p>Así que gracias, Fosfo.</p>
+          <p class="letter-list">Gracias por cada vez que pudimos hablar.<br>
+Gracias por cada llamada.<br>
+Gracias por cada momento jugando.<br>
+Gracias por los eventos que te conci.<br>
+Gracias por escucharme cuando te compartí cosas del evento.<br>
+Gracias por tu compañía en días donde quizá yo no estaba del todo bien.<br>
+Gracias por ser tan tierna.<br>
+Gracias por ser tan tú.</p>
+          <p>Y perdón también si a veces no sé expresarme bien. Perdón si a veces parezco intenso o si no encuentro la forma correcta de decir las cosas. No lo hago con mala intención. Solo pasa que hay sentimientos que se sienten grandes y a veces uno no sabe cómo acomodarlos en palabras pequeñas. Pero todo esto nace desde un lugar bonito, sincero y respetuoso.</p>
+          <p>Hoy solo quiero que seas feliz. Quiero que disfrutes tu cumpleaños. Quiero que te sientas querida. Quiero que recibas mucho amor, muchos abrazos, muchos mensajes bonitos y muchas razones para sonreír. Quiero que este día te recuerde que eres una persona valiosa, hermosa y especial.</p>
+          <p>Y aunque yo no pueda darte todo el mundo, sí quería darte algo mío: mis palabras, mi cariño y mi gratitud.</p>
+          <p class="letter-emphasis">Feliz cumpleaños, mi Fosforito linda, hermosa, preciosa, dulzura.</p>
+          <p>Espero que este nuevo año de tu vida sea tan bonito como lo que tú transmites. Espero que nunca te falten motivos para seguir adelante. Espero que cada día encuentres algo que te haga sonreír. Espero que la vida te regale momentos suaves, personas buenas y sueños cumplidos.</p>
+          <p>Y sobre todo, espero que nunca olvides esto:</p>
+          <p class="letter-list">Te quiero mucho.<br>
+Te aprecio muchísimo.<br>
+Me importas demasiado.<br>
+Y me siento muy agradecido de haberte conocido.</p>
+          <p>Porque coincidir contigo, aunque haya sido hace poco, se volvió una de esas cosas bonitas que uno no quiere olvidar.</p>
+          <p class="letter-emphasis">Con mucho cariño,<br>
+para mi Fosfo.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Hecho con cariño para Fosfo.</p>
+      <p class="footer-soft">Que este recuerdo se pueda volver a leer todas las veces que quiera.</p>
+    </footer>
+    <section id="memorySection" class="memory-section" aria-labelledby="memoryTitle">
+      <div class="memory-shell">
+        <div class="memory-header">
+          <p class="memory-kicker">Recuerdos</p>
+          <h3 id="memoryTitle">Pedacitos bonitos de ti</h3>
+          <p class="memory-intro">Un pequeño espacio para guardar esas imágenes que me recuerdan lo hermosa, tierna y especial que eres.</p>
+        </div>
+
+        <div class="memory-gallery" aria-label="Galería de recuerdos para Fosfo">
+          <figure class="memory-card memory-card-large">
+            <div class="photo-frame">
+              <img src="assets/recuerdos/recuerdo-1.jpg" alt="Recuerdo 1 de Fosfo" loading="lazy">
+            </div>
+            <figcaption>
+              <span>Imagen 1</span>
+              Vi que tienes un delineado hermoso; se nota lo buena que eres en eso.
+            </figcaption>
+          </figure>
+
+          <figure class="memory-card">
+            <div class="photo-frame">
+              <img src="assets/recuerdos/recuerdo-2.jpg" alt="Recuerdo 2 de Fosfo" loading="lazy">
+            </div>
+            <figcaption>
+              <span>Imagen 2</span>
+              Me demuestra mucho lo hermosa que te ves con cualquier paso de cambio de cabello.
+            </figcaption>
+          </figure>
+
+          <figure class="memory-card">
+            <div class="photo-frame">
+              <img src="assets/recuerdos/recuerdo-3.jpg" alt="Recuerdo 3 de Fosfo" loading="lazy">
+            </div>
+            <figcaption>
+              <span>Imagen 3</span>
+              Aquí hay algo especial: aparece Goldito y una princesa acostada.
+            </figcaption>
+          </figure>
+
+          <figure class="memory-card memory-photo-only">
+            <div class="photo-frame">
+              <img src="assets/recuerdos/recuerdo-4.png" alt="Recuerdo 4 de Fosfo" loading="lazy">
+            </div>
+          </figure>
+
+          <figure class="memory-card memory-photo-only">
+            <div class="photo-frame">
+              <img src="assets/recuerdos/recuerdo-5.png" alt="Recuerdo 5 de Fosfo" loading="lazy">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <audio id="backgroundMusic" class="background-music" src="assets/music/comforting-hug.mp3" preload="auto" loop aria-hidden="true"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
